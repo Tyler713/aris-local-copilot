@@ -269,7 +269,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\aris-local.ps1 research-pipel
 - 图表自动生成
 - 本地模型双 reviewer 版本
 
-## 为什么这个项目适合引流
+## 为什么这个项目合适
 
 因为它击中的不是再做一个 AI 工具，而是一个很实际的痛点：
 
@@ -290,6 +290,3 @@ powershell -ExecutionPolicy Bypass -File .\scripts\aris-local.ps1 research-pipel
 - Agent 路由说明：.github/copilot-instructions.md
 - Skills 目录：.github/skills/
 
-## 许可
-
-当前仓库尚未单独补充 license 文件。若你准备公开传播，建议尽快补齐许可证声明。
