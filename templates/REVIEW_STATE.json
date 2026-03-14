@@ -1,0 +1,11 @@
+{
+  "topic": "",
+  "status": "initialized",
+  "current_round": 1,
+  "max_rounds": 4,
+  "positive_threshold": 6.0,
+  "last_score": null,
+  "last_updated": "",
+  "action_items": [],
+  "history": []
+}
